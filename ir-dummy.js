@@ -1,4 +1,5 @@
 (function() {
+    console.log('JS loaded');
     // 1. 表示させたい場所のIDを探す
     // ※CMS側で <div id="ir-news-area"></div> を用意しておく想定
     var target = document.getElementById('ir-news-area');
